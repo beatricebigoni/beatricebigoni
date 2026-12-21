@@ -33,4 +33,4 @@ I work on machine learning, deep learning, NLP / LLM agents and data pipelines, 
 
 ### Languages
 
-Italian (native) · English (C1) · French (B1)
+Italian (native) · English (C1) · French (B2)
